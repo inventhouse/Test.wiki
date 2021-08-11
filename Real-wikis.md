@@ -1,1 +1,1 @@
-Real wikis create pages from links!
+Real wikis create pages from links!  Another [missing page link](Missing-page)
