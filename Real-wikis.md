@@ -1,0 +1,1 @@
+Real wikis create pages from links!
